@@ -1,3 +1,5 @@
+
+import Image from 'next/image'; // Import next/image
 import type { Order } from '@/types/order';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -10,7 +12,7 @@ interface OrderSummaryProps {
   order: Order;
   onUpdateQuantity: (itemName: string, quantity: number) => void;
   onRemoveItem: (itemName: string) => void;
-  onSubmitOrder: () => void; // Add onSubmitOrder prop
+  onSubmitOrder: () => void;
 }
 
 export function OrderSummary({ order, onUpdateQuantity, onRemoveItem, onSubmitOrder }: OrderSummaryProps) {
@@ -21,18 +23,31 @@ export function OrderSummary({ order, onUpdateQuantity, onRemoveItem, onSubmitOr
         <CardDescription>Review items and submit your order.</CardDescription>
       </CardHeader>
       <CardContent className="p-0">
-        <ScrollArea className="h-[300px] px-6">
+        <ScrollArea className="h-[300px] px-4 md:px-6"> {/* Adjusted padding */}
           {order.items.length === 0 ? (
             <p className="text-muted-foreground text-center py-10">Your order is empty.</p>
           ) : (
             <ul className="space-y-4">
               {order.items.map((item) => (
-                <li key={item.name} className="flex items-center justify-between space-x-2">
-                  <div className="flex-1 min-w-0">
-                    <p className="font-medium truncate">{item.name}</p>
-                    <p className="text-sm text-muted-foreground">
-                      R {item.price.toFixed(2)}
-                    </p>
+                <li key={item.name} className="flex items-center justify-between space-x-2 py-2 border-b border-border last:border-b-0">
+                  <div className="flex items-center space-x-2 flex-1 min-w-0">
+                     <div className="relative h-10 w-10 flex-shrink-0 overflow-hidden rounded-sm">
+                        <Image
+                            src={item.imageUrl}
+                            alt={item.name}
+                            fill
+                            sizes="40px"
+                            style={{ objectFit: 'cover' }}
+                            className="bg-muted"
+                            data-ai-hint={`${item.category.toLowerCase()} ${item.name.split(' ')[0].toLowerCase()}`}
+                        />
+                    </div>
+                    <div className="flex-1 min-w-0">
+                      <p className="text-sm font-medium truncate">{item.name}</p>
+                      <p className="text-xs text-muted-foreground">
+                        R {item.price.toFixed(2)}
+                      </p>
+                    </div>
                   </div>
                   <div className="flex items-center space-x-1">
                      <Button
@@ -42,14 +57,14 @@ export function OrderSummary({ order, onUpdateQuantity, onRemoveItem, onSubmitOr
                         onClick={() => onUpdateQuantity(item.name, item.quantity - 1)}
                         aria-label="Decrease quantity"
                       >
-                       <Minus className="h-4 w-4" />
+                       <Minus className="h-3 w-3" /> {/* Slightly smaller icon */}
                      </Button>
                      <Input
                         type="number"
                         min="1"
                         value={item.quantity}
                         onChange={(e) => onUpdateQuantity(item.name, parseInt(e.target.value) || 1)}
-                        className="h-8 w-12 text-center px-1"
+                        className="h-7 w-10 text-center px-1 text-sm" // Smaller input
                         aria-label={`Quantity for ${item.name}`}
                       />
                       <Button
@@ -59,13 +74,13 @@ export function OrderSummary({ order, onUpdateQuantity, onRemoveItem, onSubmitOr
                          onClick={() => onUpdateQuantity(item.name, item.quantity + 1)}
                          aria-label="Increase quantity"
                        >
-                        <Plus className="h-4 w-4" />
+                        <Plus className="h-3 w-3" /> {/* Slightly smaller icon */}
                       </Button>
                   </div>
                    <Button
                       variant="ghost"
                       size="icon"
-                      className="h-8 w-8 text-destructive hover:bg-destructive/10"
+                      className="h-7 w-7 text-destructive hover:bg-destructive/10" // Slightly smaller button
                       onClick={() => onRemoveItem(item.name)}
                       aria-label={`Remove ${item.name}`}
                     >
@@ -79,9 +94,9 @@ export function OrderSummary({ order, onUpdateQuantity, onRemoveItem, onSubmitOr
       </CardContent>
       {order.items.length > 0 && (
           <>
-            <Separator className="my-4" />
-            <CardFooter className="flex flex-col space-y-4">
-                <div className="flex justify-between w-full text-lg font-semibold">
+            <Separator className="my-2" /> {/* Reduced margin */}
+            <CardFooter className="flex flex-col space-y-3 px-4 md:px-6 py-4"> {/* Adjusted padding */}
+                <div className="flex justify-between w-full text-base font-semibold"> {/* Slightly smaller text */}
                     <span>Total:</span>
                     <span>R {order.total.toFixed(2)}</span>
                 </div>

@@ -1,3 +1,4 @@
+
 'use client'; // Mark as client component due to hooks (useState, useEffect, useOrder)
 
 import { useState, useEffect } from 'react';
@@ -8,6 +9,7 @@ import { OrderSummary } from '@/components/order/order-summary';
 import { OrderSubmissionDialog } from '@/components/order/order-submission-dialog';
 import { useOrder } from '@/hooks/use-order';
 import { Skeleton } from '@/components/ui/skeleton';
+import { Separator } from '@/components/ui/separator'; // Import Separator
 
 export default function Home() {
   const [menu, setMenu] = useState<MenuItem[]>([]);
@@ -38,6 +40,12 @@ export default function Home() {
   }, []);
 
   const handleSubmitOrder = () => {
+    // Basic validation: Ensure there are items before opening dialog
+    if (order.items.length === 0) {
+      // Optionally show a toast message here
+      console.log("Cannot submit empty order");
+      return;
+    }
     setIsSubmitDialogOpen(true);
   };
 
@@ -50,15 +58,19 @@ export default function Home() {
             <h1 className="text-3xl font-bold mb-6 text-primary">Menu</h1>
             {isLoading && (
               <div className="space-y-4">
-                <Skeleton className="h-12 w-1/3" />
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                  <Skeleton className="h-48" />
-                  <Skeleton className="h-48" />
-                  <Skeleton className="h-48" />
-                  <Skeleton className="h-48" />
-                  <Skeleton className="h-48" />
-                  <Skeleton className="h-48" />
-                </div>
+                <Skeleton className="h-12 w-1/3 mb-4" />
+                 <div className="space-y-6">
+                    {[...Array(3)].map((_, index) => (
+                      <div key={index}>
+                        <Skeleton className="h-8 w-1/4 mb-4" />
+                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                          <Skeleton className="h-64" />
+                          <Skeleton className="h-64" />
+                          <Skeleton className="h-64" />
+                        </div>
+                      </div>
+                    ))}
+                 </div>
               </div>
             )}
             {error && <p className="text-destructive text-center">{error}</p>}

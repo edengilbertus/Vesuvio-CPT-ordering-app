@@ -1,3 +1,5 @@
+
+import Image from 'next/image';
 import type { MenuItem } from '@/services/pizza-vesuvio';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -10,12 +12,23 @@ interface MenuItemCardProps {
 
 export function MenuItemCard({ item, onAddItem }: MenuItemCardProps) {
   return (
-    <Card className="flex flex-col justify-between h-full shadow-md hover:shadow-lg transition-shadow duration-200">
+    <Card className="flex flex-col justify-between h-full shadow-md hover:shadow-lg transition-shadow duration-200 overflow-hidden">
+       <div className="relative w-full h-40">
+         <Image
+           src={item.imageUrl}
+           alt={item.name}
+           fill
+           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" // Example sizes, adjust as needed
+           style={{ objectFit: 'cover' }}
+           className="bg-muted"
+           data-ai-hint={`${item.category.toLowerCase()} ${item.name.split(' ')[0].toLowerCase()}`} // Simple hint based on category and name
+         />
+       </div>
       <CardHeader>
         <CardTitle>{item.name}</CardTitle>
         <CardDescription>{item.description}</CardDescription>
       </CardHeader>
-      <CardContent>
+      <CardContent className="pt-2"> {/* Reduced top padding */}
         <p className="text-lg font-semibold text-primary">
           R {item.price.toFixed(2)}
         </p>

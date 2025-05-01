@@ -1,3 +1,4 @@
+
 /**
  * Represents a menu item at Pizza Vesuvio.
  */
@@ -18,6 +19,10 @@ export interface MenuItem {
    * The category of the menu item (e.g., Pizza, Pasta, Dessert).
    */
   category: string;
+  /**
+   * The URL of an image representing the menu item.
+   */
+  imageUrl: string;
 }
 
 /**
@@ -41,36 +46,42 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: 'Tomato base, mozzarella, basil.',
       price: 85.00,
       category: 'Pizza',
+      imageUrl: 'https://picsum.photos/seed/margherita/300/200',
     },
     {
       name: 'Pepperoni',
       description: 'Tomato base, mozzarella, pepperoni.',
       price: 105.00,
       category: 'Pizza',
+      imageUrl: 'https://picsum.photos/seed/pepperoni/300/200',
     },
      {
       name: 'Hawaiian',
       description: 'Tomato base, mozzarella, ham, pineapple.',
       price: 100.00,
       category: 'Pizza',
+      imageUrl: 'https://picsum.photos/seed/hawaiian/300/200',
     },
     {
       name: 'Vegetarian',
       description: 'Tomato base, mozzarella, mixed peppers, mushrooms, olives, onion.',
       price: 110.00,
       category: 'Pizza',
+      imageUrl: 'https://picsum.photos/seed/vegetarian/300/200',
     },
      {
       name: 'Quattro Stagioni',
       description: 'Tomato base, mozzarella, ham, mushrooms, artichokes, olives.',
       price: 120.00,
       category: 'Pizza',
+      imageUrl: 'https://picsum.photos/seed/quattro/300/200',
     },
      {
       name: 'Vesuvio Special',
       description: 'Tomato base, mozzarella, salami, bacon, mushrooms, garlic, chilli.',
       price: 130.00,
       category: 'Pizza',
+      imageUrl: 'https://picsum.photos/seed/vesuvio/300/200',
     },
 
     // Pastas (Example Category)
@@ -79,18 +90,21 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: 'Classic meat sauce with spaghetti.',
       price: 95.00,
       category: 'Pasta',
+      imageUrl: 'https://picsum.photos/seed/bolognese/300/200',
     },
     {
       name: 'Penne Arrabbiata',
       description: 'Spicy tomato sauce with penne pasta.',
       price: 90.00,
       category: 'Pasta',
+      imageUrl: 'https://picsum.photos/seed/arrabbiata/300/200',
     },
     {
       name: 'Fettuccine Alfredo',
       description: 'Creamy parmesan sauce with fettuccine.',
       price: 105.00,
       category: 'Pasta',
+      imageUrl: 'https://picsum.photos/seed/alfredo/300/200',
     },
 
     // Desserts (Example Category)
@@ -99,12 +113,14 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: 'Classic Italian coffee-flavored dessert.',
       price: 65.00,
       category: 'Dessert',
+      imageUrl: 'https://picsum.photos/seed/tiramisu/300/200',
     },
      {
       name: 'Chocolate Lava Cake',
       description: 'Warm chocolate cake with a gooey center.',
       price: 70.00,
       category: 'Dessert',
+      imageUrl: 'https://picsum.photos/seed/lavacake/300/200',
     },
 
     // Drinks (Example Category)
@@ -113,24 +129,28 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: '330ml Can',
       price: 20.00,
       category: 'Drinks',
+      imageUrl: 'https://picsum.photos/seed/coke/300/200',
     },
     {
       name: 'Sprite',
       description: '330ml Can',
       price: 20.00,
       category: 'Drinks',
+      imageUrl: 'https://picsum.photos/seed/sprite/300/200',
     },
      {
       name: 'Still Water',
       description: '500ml Bottle',
       price: 15.00,
       category: 'Drinks',
+      imageUrl: 'https://picsum.photos/seed/water/300/200',
     },
     {
       name: 'Sparkling Water',
       description: '500ml Bottle',
       price: 18.00,
       category: 'Drinks',
+      imageUrl: 'https://picsum.photos/seed/sparkling/300/200',
     }
   ];
 }
