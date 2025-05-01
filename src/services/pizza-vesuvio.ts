@@ -90,7 +90,7 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: 'Classic meat sauce with spaghetti.',
       price: 95.00,
       category: 'Pasta',
-      imageUrl: 'https://picsum.photos/seed/bolognese/300/200',
+      imageUrl: 'https://i.pinimg.com/564x/64/59/6b/64596bb47fa084f588c7ef0a1359e798.jpg',
     },
     {
       name: 'Penne Arrabbiata',
