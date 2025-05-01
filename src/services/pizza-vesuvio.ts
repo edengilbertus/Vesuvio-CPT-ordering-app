@@ -114,7 +114,7 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: 'Classic Italian coffee-flavored dessert.',
       price: 65.00,
       category: 'Dessert',
-      imageUrl: 'https://image.pollinations.ai/prompt/slice%20of%20tiramisu%20on%20a%20plate', // Updated image URL
+      imageUrl: 'https://image.pollinations.ai/prompt/slice%20of%20tiramisu%20on%20a%20plate',
     },
      {
       name: 'Chocolate Lava Cake',
@@ -130,14 +130,14 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: '330ml Can',
       price: 20.00,
       category: 'Drinks',
-      imageUrl: 'https://image.pollinations.ai/prompt/coca%20cola%20can%20on%20ice', // Updated image URL
+      imageUrl: 'https://image.pollinations.ai/prompt/coca%20cola%20can%20on%20ice',
     },
     {
       name: 'Sprite',
       description: '330ml Can',
       price: 20.00,
       category: 'Drinks',
-      imageUrl: 'https://picsum.photos/seed/sprite/300/200',
+      imageUrl: 'https://image.pollinations.ai/prompt/sprite%20can', // Updated image URL
     },
      {
       name: 'Still Water',
