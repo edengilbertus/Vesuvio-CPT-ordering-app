@@ -1,4 +1,5 @@
 
+
 /**
  * Represents a menu item at Pizza Vesuvio.
  */
@@ -81,7 +82,7 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: 'Tomato base, mozzarella, salami, bacon, mushrooms, garlic, chilli.',
       price: 130.00,
       category: 'Pizza',
-      imageUrl: 'https://i.pinimg.com/originals/c1/03/41/c10341e0cb265f1db86b48459942c056.jpg',
+      imageUrl: 'https://i.imgur.com/p14UbV7.jpeg',
     },
 
     // Pastas (Example Category)
@@ -154,5 +155,6 @@ export async function getMenu(): Promise<MenuItem[]> {
     }
   ];
 }
+
 
 
