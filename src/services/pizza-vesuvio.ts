@@ -67,7 +67,7 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: 'Tomato base, mozzarella, mixed peppers, mushrooms, olives, onion.',
       price: 110.00,
       category: 'Pizza',
-      imageUrl: 'https://picsum.photos/seed/vegetarian/300/200',
+      imageUrl: 'https://i.imgur.com/UQ80wKP.jpeg',
     },
      {
       name: 'Quattro Stagioni',
@@ -154,6 +154,7 @@ export async function getMenu(): Promise<MenuItem[]> {
     }
   ];
 }
+
 
 
 
