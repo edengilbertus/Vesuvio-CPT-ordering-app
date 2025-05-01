@@ -94,7 +94,7 @@ export default function Home() {
          order={order}
        />
        <footer className="py-4 text-center text-xs text-muted-foreground border-t mt-8">
-          Vesuvio CPT Ordering App - Created for demo purposes. Please verify details with the restaurant.
+ This site was designed by Eden Gilbert and my contacts are on bio.site/edengilbert.
        </footer>
     </div>
   );

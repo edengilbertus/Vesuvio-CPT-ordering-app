@@ -1,5 +1,4 @@
-# Firebase Studio
 
-This is a NextJS starter in Firebase Studio.
+This site was designed by Eden Gilbert and my contacts are on bio.site/edengilbert.
 
-To get started, take a look at src/app/page.tsx.
+altrnatively my telegram account https://t.me/edengilbert

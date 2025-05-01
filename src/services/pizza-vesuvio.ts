@@ -46,21 +46,21 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: 'Tomato base, mozzarella, basil.',
       price: 85.00,
       category: 'Pizza',
-      imageUrl: 'https://i.imgur.com/0Fo1ays.jpeg',
+      imageUrl: 'https://i.imgur.com/ROM4V8Z.jpeg',
     },
     {
       name: 'Pepperoni',
       description: 'Tomato base, mozzarella, pepperoni.',
       price: 105.00,
       category: 'Pizza',
-      imageUrl: 'https://picsum.photos/seed/pepperoni/300/200',
+      imageUrl: 'https://i.imgur.com/SiLMNon.jpeg',
     },
      {
       name: 'Hawaiian',
       description: 'Tomato base, mozzarella, ham, pineapple.',
       price: 100.00,
       category: 'Pizza',
-      imageUrl: 'https://picsum.photos/seed/hawaiian/300/200',
+      imageUrl: 'https://i.imgur.com/sERmtx1.jpeg', // Updated URL
     },
     {
       name: 'Vegetarian',
@@ -90,21 +90,21 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: 'Classic meat sauce with spaghetti.',
       price: 95.00,
       category: 'Pasta',
-      imageUrl: 'https://i.pinimg.com/564x/64/59/6b/64596bb47fa084f588c7ef0a1359e798.jpg',
+      imageUrl: 'https://i.imgur.com/ZGXL5tX.jpeg',
     },
     {
       name: 'Penne Arrabbiata',
       description: 'Spicy tomato sauce with penne pasta.',
       price: 90.00,
       category: 'Pasta',
-      imageUrl: 'https://picsum.photos/seed/arrabbiata/300/200',
+      imageUrl: 'https://i.imgur.com/Wt77N3Q.jpeg',
     },
     {
       name: 'Fettuccine Alfredo',
       description: 'Creamy parmesan sauce with fettuccine.',
       price: 105.00,
       category: 'Pasta',
-      imageUrl: 'https://picsum.photos/seed/alfredo/300/200',
+      imageUrl: 'https://i.imgur.com/7yRUCbw.jpeg',
     },
 
     // Desserts (Example Category)
@@ -143,14 +143,14 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: '500ml Bottle',
       price: 15.00,
       category: 'Drinks',
-      imageUrl: 'https://images.unsplash.com/photo-1606210094729-5c9d51c54e11?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+      imageUrl: 'https://i.imgur.com/OSNNB92.jpeg',
     },
     {
       name: 'Sparkling Water',
       description: '500ml Bottle',
       price: 18.00,
       category: 'Drinks',
-      imageUrl: 'https://images.unsplash.com/photo-1571623498272-2578ca581978?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+      imageUrl: 'https://i.imgur.com/vBz8nAK.jpeg',
     }
   ];
 }
