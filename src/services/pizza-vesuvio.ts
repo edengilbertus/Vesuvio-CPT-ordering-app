@@ -1,4 +1,5 @@
 
+
 /**
  * Represents a menu item at Pizza Vesuvio.
  */
@@ -129,7 +130,7 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: '330ml Can',
       price: 20.00,
       category: 'Drinks',
-      imageUrl: 'https://picsum.photos/seed/coke/300/200',
+      imageUrl: 'https://image.pollinations.ai/prompt/coca%20cola%20can%20on%20ice', // Updated image URL
     },
     {
       name: 'Sprite',
