@@ -81,7 +81,7 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: 'Tomato base, mozzarella, salami, bacon, mushrooms, garlic, chilli.',
       price: 130.00,
       category: 'Pizza',
-      imageUrl: 'https://i.imgur.com/et1lEBW.jpeg',
+      imageUrl: 'https://i.pinimg.com/originals/c1/03/41/c10341e0cb265f1db86b48459942c056.jpg',
     },
 
     // Pastas (Example Category)
