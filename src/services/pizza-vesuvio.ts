@@ -120,7 +120,7 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: 'Warm chocolate cake with a gooey center.',
       price: 70.00,
       category: 'Dessert',
-      imageUrl: 'https://picsum.photos/seed/lavacake/300/200',
+      imageUrl: 'https://image.pollinations.ai/prompt/chocolate%20lava%20cake',
     },
 
     // Drinks (Example Category)
