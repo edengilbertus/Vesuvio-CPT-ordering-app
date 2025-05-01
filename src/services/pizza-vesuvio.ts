@@ -1,5 +1,4 @@
 
-
 /**
  * Represents a menu item at Pizza Vesuvio.
  */
@@ -144,7 +143,7 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: '500ml Bottle',
       price: 15.00,
       category: 'Drinks',
-      imageUrl: 'https://images.unsplash.com/photo-1557479011-30c154c5f648?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+      imageUrl: 'https://images.unsplash.com/photo-1606210094729-5c9d51c54e11?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     },
     {
       name: 'Sparkling Water',
