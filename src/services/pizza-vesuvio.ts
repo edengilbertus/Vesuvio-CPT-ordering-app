@@ -81,7 +81,7 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: 'Tomato base, mozzarella, salami, bacon, mushrooms, garlic, chilli.',
       price: 130.00,
       category: 'Pizza',
-      imageUrl: 'https://picsum.photos/seed/vesuvio/300/200',
+      imageUrl: 'https://i.imgur.com/0Fo1ays.jpeg',
     },
 
     // Pastas (Example Category)
@@ -143,7 +143,7 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: '500ml Bottle',
       price: 15.00,
       category: 'Drinks',
-      imageUrl: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASwAAAEsCAYAAAB5fY5lAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAIGNIUk0AAHolAACAgwAA+f8AAH0AAJjYAAEgAAAOgAAAHhgHa0JGAAAAAAElFTkSuQmCC',
+      imageUrl: 'https://images.unsplash.com/photo-1606210094729-5c9d51c54e11?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     },
     {
       name: 'Sparkling Water',
