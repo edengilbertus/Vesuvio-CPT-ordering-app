@@ -151,7 +151,8 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: '500ml Bottle',
       price: 18.00,
       category: 'Drinks',
-      imageUrl: 'https://picsum.photos/seed/sparkling/300/200',
+      imageUrl: 'https://images.unsplash.com/photo-1571623498272-2578ca581978?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     }
   ];
 }
+
