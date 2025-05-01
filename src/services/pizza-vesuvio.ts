@@ -46,7 +46,7 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: 'Tomato base, mozzarella, basil.',
       price: 85.00,
       category: 'Pizza',
-      imageUrl: 'https://picsum.photos/seed/margherita/300/200',
+      imageUrl: 'https://i.imgur.com/0Fo1ays.jpeg',
     },
     {
       name: 'Pepperoni',
