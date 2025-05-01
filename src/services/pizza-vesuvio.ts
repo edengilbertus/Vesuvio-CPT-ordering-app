@@ -1,5 +1,4 @@
 
-
 /**
  * Represents a menu item at Pizza Vesuvio.
  */
@@ -75,7 +74,7 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: 'Tomato base, mozzarella, ham, mushrooms, artichokes, olives.',
       price: 120.00,
       category: 'Pizza',
-      imageUrl: 'https://res.cloudinary.com/dvqmbznpg/image/upload/v1718378691/samples/food/olives-pizza.jpg',
+      imageUrl: 'https://i.imgur.com/uv6zgYd.jpeg',
     },
      {
       name: 'Vesuvio Special',
@@ -155,6 +154,7 @@ export async function getMenu(): Promise<MenuItem[]> {
     }
   ];
 }
+
 
 
 
