@@ -113,7 +113,7 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: 'Classic Italian coffee-flavored dessert.',
       price: 65.00,
       category: 'Dessert',
-      imageUrl: 'https://picsum.photos/seed/tiramisu/300/200',
+      imageUrl: 'https://image.pollinations.ai/prompt/slice%20of%20tiramisu%20on%20a%20plate', // Updated image URL
     },
      {
       name: 'Chocolate Lava Cake',
