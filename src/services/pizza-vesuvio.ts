@@ -74,7 +74,7 @@ export async function getMenu(): Promise<MenuItem[]> {
       description: 'Tomato base, mozzarella, ham, mushrooms, artichokes, olives.',
       price: 120.00,
       category: 'Pizza',
-      imageUrl: 'https://picsum.photos/seed/quattro/300/200',
+      imageUrl: 'https://res.cloudinary.com/dvqmbznpg/image/upload/v1718378691/samples/food/olives-pizza.jpg',
     },
      {
       name: 'Vesuvio Special',
